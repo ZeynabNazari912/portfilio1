@@ -1,0 +1,132 @@
+body {
+    background-color: #1c1c2b;
+    font-family: Arial;
+}
+
+.navbar {
+    background-color: #2a2a40;
+    border-bottom: 2px solid #ffc107;
+}
+
+.navbar-brand {
+    font-family: 'Poppins', sans-serif;
+}
+
+.zeynab {
+    font-family: 'Pacifico', cursive;
+    color: #ffc107;
+    font-size: 40px;
+}
+
+.name {
+    color: #ffc107;
+}
+
+.hero {
+    padding: 60px;
+}
+
+.typing-loop {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #ffc107;
+    width: 0;
+    animation: typing 4s steps(13) infinite, blink 0.7s infinite;
+}
+
+@keyframes typing {
+    0%   { width: 0 }
+    40%  { width: 13ch }
+    60%  { width: 13ch }
+    100% { width: 0 }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+.card {
+    margin: 10px;
+    background-color: #2a2a40;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.hover-img {
+    transition: 0.3s;
+}
+
+.hover-img:hover {
+    transform: scale(1.05);
+}
+
+.skill-box {
+    background-color: #2a2a40;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    color: white;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: scale(1.05);
+    color: #ffc107;
+    box-shadow: 0 0 10px #ffc107;
+}
+
+.btn {
+    transition: 0.3s;
+    
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+
+.social-box {
+    display: block;         
+    background-color: #2a2a40;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+
+    color: white;          
+    text-decoration: none;   
+
+    transition: 0.3s;
+}
+.social-box:hover {
+    transform: scale(1.05);
+    color: #ffc107;
+    box-shadow: 0 0 10px #ffc107;
+}
+
+.form-control {
+    background-color: #2a2a40;
+    color: white;
+    border: 1px solid #444;
+}
+
+.form-control:focus {
+    background-color: #2a2a40;
+    color: white;
+    border-color: #ffc107;
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: #cccccc;
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #2a2a40;
+    border-top: 2px solid #ffc107;
+}
